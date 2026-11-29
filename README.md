@@ -5,6 +5,9 @@ SaaS-style task manager where every major behaviour is controlled by a
 [Flagsmith](https://flagsmith.com) feature flag, so features can be rolled out,
 A/B tested, targeted by segment, or killed instantly — with no redeploy.
 
+- **Live demo:** https://rjrajput-web3.github.io/focusflow-toggle-wars/
+- **Demo video (71s):** https://github.com/rjrajput-web3/focusflow-toggle-wars/releases/download/demo-v1/focusflow-demo.mp4
+
 ## Flags
 
 | Flag | Type | What it controls |
